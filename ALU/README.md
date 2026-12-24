@@ -1,46 +1,28 @@
+# 4-bit ALU using Verilog HDL
 
-# 🔢 4-Bit ALU using Verilog HDL
+This project implements a combinational 4-bit Arithmetic Logic Unit using Verilog HDL. Two 4-bit operands (`a`, `b`) and a 3-bit select signal (`sel`) control the operation.
 
-This project implements a simple **4-bit Arithmetic Logic Unit (ALU)** using **Verilog HDL**.  
-The ALU performs different arithmetic and logical operations based on the select input.
-
----
-
-## 🚀 Features
-
-✅ 4-bit ALU Design  
-✅ Verilog HDL Implementation  
-✅ Testbench for Simulation  
-✅ Waveform Verification using EDA Playground  
-✅ Beginner-Friendly RTL Project
-
----
-
-## ⚙️ Operations Supported
+## Operations Implemented
 
 | Select (`sel`) | Operation |
-|----------------|-----------|
-| 000 | Addition |
-| 001 | Subtraction |
-| 010 | AND |
-| 011 | OR |
-| 100 | XOR |
-| 101 | NAND |
-| 110 | NOR |
-| 111 | NOT A |
+|---|---|
+| `000` | Addition (`a + b`) |
+| `001` | Subtraction (`a - b`) |
+| `010` | Bitwise AND |
+| `011` | Bitwise OR |
+| `100` | Bitwise XOR |
+| `101` | Bitwise NOT of A (`~a`) |
+| `110` | Left shift A by one (`a << 1`) |
+| `111` | Right shift A by one (`a >> 1`) |
 
----
+This table reflects the current case statements in `alu.v`.
 
-## 📁 Files Included
+## Files
 
-```text
-alu.v          → ALU Design Module
-alu_tb.v       → Testbench File
-waveform.png   → Simulation Waveform
-README.md      → Project Documentation
-🛠️ Tools Used
-Verilog HDL
-EDA Playground
-EPWave Viewer
-▶️ Simulation
-The design was simulated using EDA Playground and verified through waveform analysis.
+- `alu.v` — ALU RTL module
+- `alu_tb.v` — testbench that applies all eight select values
+- `waveform.jpg` — saved simulation waveform
+
+## Simulation
+
+The design was simulated using EDA Playground and inspected with EPWave, as documented for this project.
